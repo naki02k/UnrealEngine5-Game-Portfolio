@@ -1,3 +1,5 @@
+// Fill out your copyright notice in the Description page of Project Settings.
+
 #include "Item_AddTime.h"
 #include "ScoreManager.h"
 #include "Kismet/GameplayStatics.h"

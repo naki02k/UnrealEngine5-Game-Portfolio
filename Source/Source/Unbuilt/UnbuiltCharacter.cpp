@@ -1,3 +1,5 @@
+// Fill out your copyright notice in the Description page of Project Settings.
+
 #include "UnbuiltCharacter.h"
 #include "ScoreManager.h"
 #include "Animation/AnimInstance.h"

@@ -1,3 +1,5 @@
+// Fill out your copyright notice in the Description page of Project Settings.
+
 #include "UnbuiltGameMode.h"
 #include "UnbuiltCharacter.h"
 #include "UObject/ConstructorHelpers.h"

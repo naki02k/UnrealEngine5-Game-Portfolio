@@ -1,3 +1,5 @@
+// Fill out your copyright notice in the Description page of Project Settings.
+
 #include "TP_PickUpComponent.h"
 
 UTP_PickUpComponent::UTP_PickUpComponent()
